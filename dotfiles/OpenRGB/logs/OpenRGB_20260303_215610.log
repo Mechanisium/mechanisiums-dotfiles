@@ -1,0 +1,11 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260303_215610
+====================================================================================================
+
+0     |Info:    [ProfileManager] Found file: green_subtle.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for green_subtle
+181   |Info:    [ResourceManager] Calling Post-detection callbacks
+181   |Info:    ------------------------------------------------------
+181   |Info:    |                Detection completed                 |
+181   |Info:    ------------------------------------------------------

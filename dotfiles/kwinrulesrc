@@ -1,0 +1,12 @@
+[4227a55b-fbaf-45a9-9955-ee944ea57b66]
+Description=Application settings for org.kde.konsole
+fullscreenrule=4
+noborderrule=2
+placementrule=2
+wmclass=konsole org.kde.konsole
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+count=1
+rules=4227a55b-fbaf-45a9-9955-ee944ea57b66

@@ -1,0 +1,16 @@
+[AC][Performance]
+PowerProfile=balanced
+
+[AC][SuspendAndShutdown]
+AutoSuspendAction=0
+LidAction=64
+
+[Battery][Performance]
+PowerProfile=power-saver
+
+[Battery][SuspendAndShutdown]
+AutoSuspendIdleTimeoutSec=1800
+LidAction=64
+
+[LowBattery][SuspendAndShutdown]
+LidAction=64

@@ -1,0 +1,33 @@
+[General]
+LastUsedVersion=210800
+SideBarPage=operations
+
+[MainWindow]
+MenuBar=Disabled
+
+[Recent Files]
+File1[$e]=$HOME/Pictures/Screenshots/Screenshot_20260404_115603.png
+File10[$e]=$HOME/Documents/Legacy Kontroller/Kontroller.jpg
+File2[$e]=/run/media/gokuro/KOBOeReader/.kobo/screensaver/Power Rangers.jpg
+File3[$e]=/run/media/gokuro/KOBOeReader/.kobo/screensaver/sc
+File4[$e]=$HOME/Pictures/Screenshots/Screenshot_20260420_223056-2.png
+File5[$e]=$HOME/Pictures/Skullb.png
+File6[$e]=/run/media/gokuro/2A3A7F613A7F2949/Users/parth/AppData/Local/Temp/868b34c5-d0eb-4a06-8c17-e7ec8ac74849.tmp
+File7[$e]=/run/media/gokuro/2A3A7F613A7F2949/Users/parth/AppData/Roaming/.minecraft/screenshots/2024-08-06_00.20.45.png
+File8[$e]=$HOME/Downloads/parth/one driv/Desktop/WhatsApp Image 2025-08-20 at 21.29.20_256a2c4f.jpg
+File9[$e]=$HOME/Pictures/318b3de8936b2d167d66d8730fea745d.jpg
+Name1[$e]=Screenshot_20260404_115603.png
+Name10[$e]=Kontroller.jpg
+Name2[$e]=Power Rangers.jpg
+Name3[$e]=sc
+Name4[$e]=Screenshot_20260420_223056-2.png
+Name5[$e]=Skullb.png
+Name6[$e]=868b34c5-d0eb-4a06-8c17-e7ec8ac74849.tmp
+Name7[$e]=2024-08-06_00.20.45.png
+Name8[$e]=WhatsApp Image 2025-08-20 at 21.29.20_256a2c4f.jpg
+Name9[$e]=318b3de8936b2d167d66d8730fea745d.jpg
+
+[SideBar]
+InformationSplitterSizes=220,255
+IsVisible ViewMode=true
+SideBarSplitterSizes=210,1534

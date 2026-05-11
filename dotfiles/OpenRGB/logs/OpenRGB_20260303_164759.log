@@ -1,0 +1,84 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260303_164759
+====================================================================================================
+
+0     |Info:    [ProfileManager] Found file: green_subtle.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for green_subtle
+57    |Info:    [ResourceManager] Initializing HID interfaces: Success
+57    |Info:    ------------------------------------------------------
+57    |Info:    |               Start device detection               |
+57    |Info:    ------------------------------------------------------
+65    |Info:    ------------------------------------------------------
+65    |Info:    |             Detecting I2C interfaces               |
+65    |Info:    ------------------------------------------------------
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 8086:A78B Subsystem: 1028:0BF8
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-10 Device 8086:A78B Subsystem: 1028:0BF8
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 0000:0000 Subsystem: 0000:0000
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-8 Device 8086:A78B Subsystem: 1028:0BF8
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-15 Device 8086:7A23 Subsystem: 1028:0BF8
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-VEN_04F3:00 Device 0000:0000 Subsystem: 0000:0000
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 8086:A78B Subsystem: 1028:0BF8
+65    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-13 Device 10DE:25EC Subsystem: 1028:0BF8
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 8086:A78B Subsystem: 1028:0BF8
+66    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-11 Device 0000:0000 Subsystem: 0000:0000
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 8086:A78B Subsystem: 1028:0BF8
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-9 Device 8086:A78B Subsystem: 1028:0BF8
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 8086:A78B Subsystem: 1028:0BF8
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-14 Device 10DE:25EC Subsystem: 1028:0BF8
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 8086:A78B Subsystem: 1028:0BF8
+66    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+66    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-12 Device 0000:0000 Subsystem: 0000:0000
+66    |Info:    ------------------------------------------------------
+66    |Info:    |               Detecting I2C devices                |
+66    |Info:    ------------------------------------------------------
+3569  |Info:    ------------------------------------------------------
+3569  |Info:    |            Detecting I2C DIMM modules              |
+3569  |Info:    ------------------------------------------------------
+3601  |Info:    [ResourceManager] Detected occupied slot 1, bus 4, type Key: 2
+3601  |Info:    ------------------------------------------------------
+3601  |Info:    |               Detecting I2C PCI devices            |
+3601  |Info:    ------------------------------------------------------
+3604  |Info:    ------------------------------------------------------
+3604  |Info:    |               Detecting HID devices                |
+3604  |Info:    ------------------------------------------------------
+3776  |Info:    [AlienWare Controller] Known platform:      E0A, Number of zones: 4
+3837  |Info:    [Dell G Series LED Controller] Registering RGB controller
+3837  |Info:    ------------------------------------------------------
+3837  |Info:    |            Detecting libusb HID devices            |
+3837  |Info:    ------------------------------------------------------
+3847  |Info:    ------------------------------------------------------
+3848  |Info:    |              Detecting other devices               |
+3848  |Info:    ------------------------------------------------------
+3865  |Info:    [ResourceManager] Calling Post-detection callbacks
+3865  |Info:    ------------------------------------------------------
+3865  |Info:    |                Detection completed                 |
+3865  |Info:    ------------------------------------------------------
+3865  |Dialog:  <h2>Some internal devices may not be detected:</h2><p>One or more I2C or SMBus interfaces failed to initialize.</p><p><b>RGB DRAM modules, some motherboards' onboard RGB lighting, and RGB Graphics Cards, will not be available in OpenRGB</b> without I2C or SMBus.</p><h4>How to fix this:</h4><p>On Linux, this is usually because the i2c-dev module is not loaded.</p><p>You must load the i2c-dev module along with the correct i2c driver for your motherboard. This is usually i2c-piix4 for AMD systems and i2c-i801 for Intel systems.</p><p>See <a href='https://help.openrgb.org/'>help.openrgb.org</a> for additional troubleshooting steps if you keep seeing this message.<br></p><h3>If you are not using internal RGB on a desktop this message is not important to you.</h3>
+3866  |Info:    [NetworkServer] Network connection thread started on port 6742
+102522|Info:    [NetworkServer] Network server started
+102698|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+102698|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+129426|Info:    [NetworkServer] Network server started
+129601|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+129601|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+147546|Info:    [NetworkServer] Network server started
+147726|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+147726|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+166105|Info:    [NetworkServer] Network server started
+167280|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+167280|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+181199|Info:    [NetworkServer] Network server started
+182377|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+182377|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+207788|Info:    [NetworkServer] Network server started
+208966|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+208966|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+227883|Info:    [NetworkServer] Network server started
+228064|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+228064|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+242022|Info:    [NetworkServer] Network server started
+243199|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+243199|Info:    [NetworkServer] Closing server connection: 127.0.0.1

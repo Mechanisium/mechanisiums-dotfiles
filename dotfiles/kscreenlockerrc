@@ -1,0 +1,7 @@
+[Daemon]
+Autolock=false
+Timeout=0
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///home/gokuro/Pictures/Skull.png
+PreviewImage=file:///home/gokuro/Pictures/Skull.png

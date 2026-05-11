@@ -1,0 +1,12 @@
+[Annotations]
+annotationToolType=1
+
+[GuiConfig]
+includePointer=true
+
+[ImageSave]
+lastImageSaveLocation=file:///home/gokuro/Pictures/Screenshots/Screenshot_20260506_182351.png
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts

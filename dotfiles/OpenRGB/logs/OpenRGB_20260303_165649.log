@@ -1,0 +1,194 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260303_165649
+====================================================================================================
+
+0     |Info:    [ProfileManager] Found file: green_subtle.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for green_subtle
+54    |Info:    [ResourceManager] Initializing HID interfaces: Success
+54    |Info:    ------------------------------------------------------
+54    |Info:    |               Start device detection               |
+54    |Info:    ------------------------------------------------------
+59    |Info:    ------------------------------------------------------
+59    |Info:    |             Detecting I2C interfaces               |
+59    |Info:    ------------------------------------------------------
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 8086:A78B Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-10 Device 8086:A78B Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 0000:0000 Subsystem: 0000:0000
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-8 Device 8086:A78B Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-15 Device 8086:7A23 Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-VEN_04F3:00 Device 0000:0000 Subsystem: 0000:0000
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 8086:A78B Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-13 Device 10DE:25EC Subsystem: 1028:0BF8
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 8086:A78B Subsystem: 1028:0BF8
+59    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-11 Device 0000:0000 Subsystem: 0000:0000
+59    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 8086:A78B Subsystem: 1028:0BF8
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-9 Device 8086:A78B Subsystem: 1028:0BF8
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 8086:A78B Subsystem: 1028:0BF8
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-14 Device 10DE:25EC Subsystem: 1028:0BF8
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 8086:A78B Subsystem: 1028:0BF8
+60    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+60    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-12 Device 0000:0000 Subsystem: 0000:0000
+60    |Info:    ------------------------------------------------------
+60    |Info:    |               Detecting I2C devices                |
+60    |Info:    ------------------------------------------------------
+3557  |Info:    ------------------------------------------------------
+3557  |Info:    |            Detecting I2C DIMM modules              |
+3557  |Info:    ------------------------------------------------------
+4895  |Info:    ------------------------------------------------------
+4895  |Info:    |               Detecting I2C PCI devices            |
+4895  |Info:    ------------------------------------------------------
+4898  |Info:    ------------------------------------------------------
+4898  |Info:    |               Detecting HID devices                |
+4898  |Info:    ------------------------------------------------------
+5069  |Info:    [AlienWare Controller] Known platform:      E0A, Number of zones: 4
+5130  |Info:    [Dell G Series LED Controller] Registering RGB controller
+5130  |Info:    ------------------------------------------------------
+5130  |Info:    |            Detecting libusb HID devices            |
+5130  |Info:    ------------------------------------------------------
+5141  |Info:    ------------------------------------------------------
+5141  |Info:    |              Detecting other devices               |
+5141  |Info:    ------------------------------------------------------
+5158  |Info:    [ResourceManager] Calling Post-detection callbacks
+5158  |Info:    ------------------------------------------------------
+5158  |Info:    |                Detection completed                 |
+5158  |Info:    ------------------------------------------------------
+5158  |Dialog:  <h2>Some internal devices may not be detected:</h2><p>One or more I2C or SMBus interfaces failed to initialize.</p><p><b>RGB DRAM modules, some motherboards' onboard RGB lighting, and RGB Graphics Cards, will not be available in OpenRGB</b> without I2C or SMBus.</p><h4>How to fix this:</h4><p>On Linux, this is usually because the i2c-dev module is not loaded.</p><p>You must load the i2c-dev module along with the correct i2c driver for your motherboard. This is usually i2c-piix4 for AMD systems and i2c-i801 for Intel systems.</p><p>See <a href='https://help.openrgb.org/'>help.openrgb.org</a> for additional troubleshooting steps if you keep seeing this message.<br></p><h3>If you are not using internal RGB on a desktop this message is not important to you.</h3>
+5158  |Info:    [NetworkServer] Network connection thread started on port 6742
+51864 |Info:    [NetworkServer] Network server started
+52041 |ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+52041 |Info:    [NetworkServer] Closing server connection: 127.0.0.1
+52058 |Info:    [NetworkServer] Network server started
+52236 |ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+52236 |Info:    [NetworkServer] Closing server connection: 127.0.0.1
+54782 |Info:    [NetworkServer] Network server started
+54960 |ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+54960 |Info:    [NetworkServer] Closing server connection: 127.0.0.1
+54978 |Info:    [NetworkServer] Network server started
+55154 |ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+55154 |Info:    [NetworkServer] Closing server connection: 127.0.0.1
+85869 |Info:    [NetworkServer] Network server started
+96180 |ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+96180 |Info:    [NetworkServer] Closing server connection: 127.0.0.1
+99658 |Info:    [NetworkServer] Network server started
+103275|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+103275|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+105397|Info:    [NetworkServer] Network server started
+105574|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+105574|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+105590|Info:    [NetworkServer] Network server started
+105764|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+105764|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+106457|Info:    [NetworkServer] Network server started
+106635|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+106635|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+106656|Info:    [NetworkServer] Network server started
+106716|Info:    [NetworkServer] Network server started
+106837|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+106837|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+106896|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+106896|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+106915|Info:    [NetworkServer] Network server started
+107091|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+107091|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+158357|Info:    [NetworkServer] Network server started
+158534|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+158534|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+171605|Info:    [NetworkServer] Network server started
+171782|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+171782|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+184474|Info:    [NetworkServer] Network server started
+185651|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+185651|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+190648|Info:    [NetworkServer] Network server started
+190825|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+190825|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+190844|Info:    [NetworkServer] Network server started
+191021|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+191021|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+209014|Info:    [NetworkServer] Network server started
+209191|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+209191|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+209207|Info:    [NetworkServer] Network server started
+210382|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+210382|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+213560|Info:    [NetworkServer] Network server started
+213737|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+213737|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+213757|Info:    [NetworkServer] Network server started
+214938|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+214938|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+236210|Info:    [NetworkServer] Network server started
+236385|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+236385|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+247387|Info:    [NetworkServer] Network server started
+247563|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+247563|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+258183|Info:    [NetworkServer] Network server started
+258360|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+258360|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+281679|Info:    [NetworkServer] Network server started
+282861|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+282861|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+307123|Info:    [NetworkServer] Network server started
+308300|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+308300|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+382518|Info:    [NetworkServer] Network server started
+383696|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+383696|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+386364|Info:    [NetworkServer] Network server started
+386541|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+386541|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+386560|Info:    [NetworkServer] Network server started
+387738|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+387738|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+388334|Info:    [NetworkServer] Network server started
+388511|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+388511|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+388529|Info:    [NetworkServer] Network server started
+389191|Info:    [NetworkServer] Network server started
+389368|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+389368|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+389384|Info:    [NetworkServer] Network server started
+389410|Info:    [NetworkServer] Network server started
+389583|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+389583|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+389594|Info:    [NetworkServer] Network server started
+389596|Info:    [NetworkServer] Network server started
+389705|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+389705|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+389769|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+389769|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+389784|Info:    [NetworkServer] Network server started
+390561|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+390561|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+390779|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+390779|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+390961|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+390961|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+418461|Info:    [NetworkServer] Network server started
+419638|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+419638|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+425222|Info:    [NetworkServer] Network server started
+426400|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+426400|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+732531|Info:    [NetworkServer] Network server started
+733710|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+733710|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+870578|Info:    [NetworkServer] Network server started
+871754|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+871754|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+1226849|Info:    [NetworkServer] Network server started
+1227026|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+1227026|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+1232907|Info:    [NetworkServer] Network server started
+1233084|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+1233084|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+1237966|Info:    [NetworkServer] Network server started
+1238143|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+1238143|Info:    [NetworkServer] Closing server connection: 127.0.0.1
+1246713|Info:    [NetworkServer] Network server started
+1246890|ERROR:   [NetworkServer] recv_select failed receiving magic, closing listener
+1246890|Info:    [NetworkServer] Closing server connection: 127.0.0.1

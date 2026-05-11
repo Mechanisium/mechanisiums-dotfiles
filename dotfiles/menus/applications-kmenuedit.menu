@@ -1,0 +1,66 @@
+<!DOCTYPE Menu PUBLIC '-//freedesktop//DTD Menu 1.0//EN' 'http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd'>
+<Menu>
+ <Menu>
+  <Name>wine-wine</Name>
+  <Menu>
+   <Name>wine-Programs</Name>
+   <Menu>
+    <Name>wine-Programs-Just Cause 2 - Complete Edition [GOG.com]</Name>
+    <Layout/>
+    <Exclude>
+     <Filename>wine-Programs-Just Cause 2 - Complete Edition [GOG.com]-Just Cause 2 - Complete Edition.desktop</Filename>
+     <Filename>wine-Programs-Just Cause 2 - Complete Edition [GOG.com]-Uninstall Just Cause 2 - Complete Edition.desktop</Filename>
+    </Exclude>
+   </Menu>
+  </Menu>
+ </Menu>
+ <Menu>
+  <Name>.hidden</Name>
+  <Include>
+   <Filename>wine-Programs-Just Cause 2 - Complete Edition [GOG.com]-Just Cause 2 - Complete Edition.desktop</Filename>
+   <Filename>wine-Programs-Just Cause 2 - Complete Edition [GOG.com]-Uninstall Just Cause 2 - Complete Edition.desktop</Filename>
+   <Filename>com.usebottles.bottles.App_2a72186b590eb1070b35148ff62473d0a2e6ef80.desktop</Filename>
+   <Filename>proton.vpn.app.gtk.desktop</Filename>
+  </Include>
+ </Menu>
+ <Menu>
+  <Name>Applications</Name>
+  <Layout>
+   <Merge type="files"/>
+   <Filename>com.usebottles.bottles.App_09087e097b4246479c2d08c0b9afd6aaaf29da53.desktop</Filename>
+   <Filename>com.usebottles.bottles.App_fb1c26c81f8d2dea96d61d3feeb5df938afb5d9a.desktop</Filename>
+   <Filename>hp-uiscan.desktop</Filename>
+   <Filename>com.usebottles.bottles.App_7a944676352c17fd1cf8a521ec4e04754acf2c18.desktop</Filename>
+   <Filename>rofi.desktop</Filename>
+   <Filename>rofi-theme-selector.desktop</Filename>
+   <Filename>com.usebottles.bottles.App_4f7b7fc337d51787fad7990d6856f0b8ba26e83b.desktop</Filename>
+  </Layout>
+  <Exclude>
+   <Filename>com.usebottles.bottles.App_2a72186b590eb1070b35148ff62473d0a2e6ef80.desktop</Filename>
+  </Exclude>
+ </Menu>
+ <Menu>
+  <Name>Internet</Name>
+  <Layout>
+   <Merge type="menus"/>
+   <Menuname>Terminal</Menuname>
+   <Merge type="files"/>
+   <Filename>bssh.desktop</Filename>
+   <Filename>bvnc.desktop</Filename>
+   <Filename>com.discordapp.Discord.desktop</Filename>
+   <Filename>firefox.desktop</Filename>
+   <Filename>org.kde.kdeconnect.app.desktop</Filename>
+   <Filename>org.kde.kdeconnect.sms.desktop</Filename>
+   <Filename>org.qbittorrent.qBittorrent.desktop</Filename>
+   <Filename>com.valvesoftware.Steam.desktop</Filename>
+   <Filename>org.telegram.desktop.desktop</Filename>
+   <Filename>transmission-qt.desktop</Filename>
+   <Filename>warthunder-launcher.desktop</Filename>
+   <Separator/>
+   <Menuname>More</Menuname>
+  </Layout>
+  <Exclude>
+   <Filename>proton.vpn.app.gtk.desktop</Filename>
+  </Exclude>
+ </Menu>
+</Menu>
