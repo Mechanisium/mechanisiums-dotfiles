@@ -1,0 +1,5 @@
+**/login.json
+**/tokens.dat
+**/session/
+**/*.key
+**/*.pem
