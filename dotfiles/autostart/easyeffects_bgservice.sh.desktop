@@ -1,6 +1,0 @@
-[Desktop Entry]
-Exec=/home/gokuro/scripts/easyeffects_bgservice.sh
-Icon=application-x-shellscript
-Name=easyeffects_bgservice.sh
-Type=Application
-X-KDE-AutostartScript=true
